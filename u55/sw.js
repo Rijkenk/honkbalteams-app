@@ -1,6 +1,6 @@
 // Service worker: maakt de app installeerbaar en laat hem openen zonder verbinding.
 // Gemaakt door scripts/build.mjs uit app/sw.js. Het versienummer verandert vanzelf bij elke wijziging, zodat telefoons de nieuwe versie ophalen.
-const VERSIE = "u55-1a9b3b5f";
+const VERSIE = "u55-730226a3";
 const BESTANDEN = ["./","index.html","style.css","config.js","app.js","manifest.webmanifest","icons/logo.jpg","icons/icon-192.png","data/wedstrijden-voorbeeld.json"];
 
 self.addEventListener("install", e => { e.waitUntil(caches.open(VERSIE).then(c => c.addAll(BESTANDEN)).then(() => self.skipWaiting())); });
